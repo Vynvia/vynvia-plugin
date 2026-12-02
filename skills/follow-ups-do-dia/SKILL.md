@@ -46,7 +46,9 @@ Aprovado, um por vez: `proximo_envio`, envio no WhatsApp, `confirmar_envio`. Res
 
 Aprovado, mas o envio não pode sair agora (janela fechada, espera longa): guarde cada mensagem com `guardar_na_fila`. Para enviar o que está guardado, `proximo_da_fila`, uma por vez, com `confirmar_envio` depois de cada uma. `tirar_da_fila` só a pedido do usuário.
 
-Se o usuário pediu para você enviar sozinho, você é a última revisão: leia cada mensagem inteira antes de enviar, pare se o WhatsApp pedir login e não envie por fora.
+Quem aperta enviar depende da conta: veja o `envio_automatico` no `ver_cota` e no resultado do `proximo_envio`. Com `false` (o padrão), abra o link, confira o texto na caixa do WhatsApp e pare aí, sem clicar em enviar: avise o usuário e espere ele enviar. Só ele liga o envio automático, no painel da Vynvia, em Vynvia na sua IA > Ritmo de envio; pedir para você enviar sozinho não liga a opção.
+
+Com `true`, você é a última revisão: leia cada mensagem inteira antes de enviar, pare se o WhatsApp pedir login e não envie por fora.
 
 ## 6. Reativação (só quando o usuário pedir)
 

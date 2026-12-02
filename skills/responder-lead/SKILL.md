@@ -37,7 +37,7 @@ Na dúvida entre dois casos, escolha o mais contido.
 
 - `gerar_mensagem` com `objetivo: "follow_up"`: a Vynvia escreve a partir da resposta registrada. Passe o caminho escolhido em `instrucao` (por exemplo, "ele só cumprimentou: uma pergunta de descoberta, sem explicar o produto").
 - Confira: a mensagem responde ao que ele perguntou? Está no tom do playbook? Não promete o que a conta não oferece?
-- Mostre ao usuário, dizendo em uma linha como você classificou a resposta. Envie só depois do ok, pelo `proximo_envio` e `confirmar_envio` (se confirmar depois, mande em `enviado_em` a hora que o WhatsApp mostra). Depois de responder a quem respondeu, a vez é do lead: aguarde a resposta dele.
+- Mostre ao usuário, dizendo em uma linha como você classificou a resposta. Só depois do ok, chame o `proximo_envio`. Quem aperta enviar segue o `envio_automatico` que ele devolve: com `false` (o padrão), deixe o texto na caixa do WhatsApp e espere o usuário enviar; com `true` e navegador, envie você. Mensagem na conversa, `confirmar_envio` (se confirmar depois, mande em `enviado_em` a hora que o WhatsApp mostra). Depois de responder a quem respondeu, a vez é do lead: aguarde a resposta dele.
 - Se você controla o navegador, use uma aba só do WhatsApp Web: abra cada `link_whatsapp_web` na mesma aba, nunca uma aba nova por envio (duas abas do WhatsApp Web se derrubam).
 
 ## Cuidados

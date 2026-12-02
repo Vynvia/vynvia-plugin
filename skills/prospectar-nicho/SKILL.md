@@ -43,6 +43,8 @@ Corte a lista no que cabe hoje (no máximo o limite diário). Se cabem 8 primeir
 
 - Só o que o usuário aprovou: ele aprova cada texto ou, no pedido de ponta a ponta, o lote que pediu.
 - Um por vez: `proximo_envio` libera e devolve o link do WhatsApp. Se responder para aguardar, espere os `aguardar_segundos` e chame de novo. Não troque de lead para furar a espera.
+- Quem aperta enviar depende da conta: o `proximo_envio` devolve `envio_automatico` (o `ver_cota` também mostra). Com `false` (o padrão): se você controla um navegador, abra o `link_whatsapp_web`, confira que o texto na caixa é o `texto_do_envio` e pare aí, sem clicar em enviar nem apertar Enter; avise o usuário e espere ele enviar. Sem navegador, entregue o link e espere ele dizer que enviou. Com `true` e um navegador sob o seu controle, envie você mesmo e veja a mensagem aparecer na conversa.
+- Só o usuário liga o envio automático, no painel da Vynvia, em Vynvia na sua IA > Ritmo de envio. Você não liga por ele, e o pedido de enviar sozinho não vale como se ligasse.
 - Depois que a mensagem saiu de verdade, `confirmar_envio` com o texto exato. Número sem WhatsApp: `desistir_envio`. `reabrir_whatsapp` só se o usuário disser que o número está certo.
 - Se o `proximo_envio` trouxer `texto_reescrito`, diga no resumo que você reescreveu a mensagem daquela empresa.
 - Aprovado, mas o envio não pode sair agora (janela fechada, espera longa): guarde cada mensagem com `guardar_na_fila`. Para enviar o que está guardado, `proximo_da_fila`, uma por vez, com `confirmar_envio` depois de cada uma. `tirar_da_fila` só a pedido do usuário.
@@ -55,7 +57,8 @@ Quando o usuário pede o trabalho inteiro de uma vez (por exemplo, "busque 30 em
 - Vale só para aquele lote. O que ele não pediu (outro nicho, outra região, mais uma busca) pede nova confirmação.
 - Dentro do lote, não pare para pedir aprovação de cada texto nem confirme de novo o que ele já disse.
 - Confira o perfil na ficha antes de `gerar_mensagem`. Empresa fora do cliente ideal não recebe mensagem: pule sem gerar e diga no resumo.
-- Revise cada mensagem como no passo 4 e envie uma por vez no ritmo do `proximo_envio`. O ritmo não muda.
+- Revise cada mensagem como no passo 4 e libere uma por vez no ritmo do `proximo_envio`. O ritmo não muda.
+- Quem aperta enviar continua sendo o do passo 5: com `envio_automatico` em `false`, o pedido de ponta a ponta não muda isso. Deixe cada texto na caixa do WhatsApp e espere o usuário enviar.
 - Sem navegador você não envia: entregue os links.
 
 ## 6. Feche com um resumo

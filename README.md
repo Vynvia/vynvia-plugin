@@ -1,12 +1,14 @@
 # Vynvia para Claude
 
-Prospecção B2B no Brasil pela sua IA. Com o plugin da Vynvia, o Claude busca empresas na região que você quiser, escreve a abordagem com os dados de cada uma, envia pelo WhatsApp uma mensagem por vez, em ritmo variado e dentro do limite diário da sua conta, e acompanha follow-ups e respostas. Tudo fica registrado na Vynvia.
+Prospecção B2B no Brasil pela sua IA. Com o plugin da Vynvia, o Claude busca empresas na região que você quiser, escreve a abordagem com os dados de cada uma, prepara o envio pelo WhatsApp uma mensagem por vez, em ritmo variado e dentro do limite diário da sua conta, e acompanha follow-ups e respostas. Tudo fica registrado na Vynvia.
+
+Quem aperta o enviar é você: a IA deixa o texto pronto na conversa. Para a IA enviar sozinha, ligue o envio automático no painel da Vynvia, em Vynvia na sua IA > Ritmo de envio.
 
 ## O que vem no plugin
 
 - **Conector `vynvia`**: o servidor MCP da Vynvia (`https://www.vynvia.com.br/api/mcp`), com login pela sua conta (OAuth).
 - **Skills**:
-  - `prospectar-nicho`: escolhe o nicho, busca, prioriza os melhores leads pelo perfil da conta e pelo limite do dia, escreve, revisa e envia o primeiro contato;
+  - `prospectar-nicho`: escolhe o nicho, busca, prioriza os melhores leads pelo perfil da conta e pelo limite do dia, escreve, revisa e prepara o envio do primeiro contato;
   - `follow-ups-do-dia`: compromissos, triagem de quem está esperando desfecho (respondeu, não respondeu, encerrou), retornos, primeiros contatos, reativação de quem ficou sem responder (quando você pedir) e um resumo no fim;
   - `responder-lead`: registra a resposta, classifica o que o lead quer e escreve a continuação certa para cada caso;
   - `o-que-esta-funcionando`: balanço da prospecção por nicho e região, com a recomendação da próxima busca.
